@@ -1,0 +1,4 @@
+<!DOCTYPE html><html><head><title>Dashboard</title><style>body{font-family:Arial;background:#f0f9f4;text-align:center}table{margin:20px auto;background:white;border-collapse:collapse}td,th{padding:12px;border:1px solid #ddd}a{color:#0f766e}</style></head>
+<body><h2>📊 Family Dashboard</h2><a href="/">← Home</a> | <a href="/log">+ Add Log</a><table><tr><th>Name</th><th>Date</th><th>Walking</th><th>Sleep</th><th>Water</th></tr>
+{% for l in logs %}<tr><td>{{l.name}}</td><td>{{l.date}}</td><td>{{l.walking}}</td><td>{{l.sleep}} hrs</td><td>{{l.water}} glasses</td></tr>{% endfor %}</table>
+{% if not logs %}<p>Inna yavdu log illa. Daily Log li add maadi!</p>{% endif %}</body></html>
