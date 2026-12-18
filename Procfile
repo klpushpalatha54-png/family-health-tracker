@@ -1,1 +1,1 @@
-web:gunicorn --chdir templates app:app
+web:gunicorn app:app
